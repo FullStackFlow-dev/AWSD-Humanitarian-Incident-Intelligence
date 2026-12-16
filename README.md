@@ -1,0 +1,12 @@
+requests
+pandas
+numpy
+pandera
+pydantic
+pydantic-settings
+SQLAlchemy
+PyMySQL
+python-dotenv
+structlog
+typer
+rich
